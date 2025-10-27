@@ -16,5 +16,10 @@ namespace _27paz2025
         {
             InitializeComponent();
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show("Ema Wiesiu");
+        }
     }
 }
